@@ -9,10 +9,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Plínio Ângelo Ferreira
+- Matricula: 905539
+- Proposta de projeto escolhida: Receitas
+- Breve descrição sobre seu projeto: Um site focado em receitas, cujo se tem os pratos que são a categoria principal, e se pode falar das diversas formas de preparo daquele prato que é a categoria secundária.
 
 
 ## Print do(s) wireframe(s) criado
